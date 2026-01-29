@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/TriProject.dir/link.d CMakeFiles/TriProject.dir/glad.c.o CMakeFiles/TriProject.dir/main.cpp.o CMakeFiles/TriProject.dir/shaders.cpp.o -o TriProject  -lGL -ldl -lglfw

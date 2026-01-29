@@ -1,0 +1,1 @@
+/usr/bin/c++  -Wl,-z,stack-size=1000000 -Wl,--dependency-file=CMakeFiles/TriProject.dir/link.d CMakeFiles/TriProject.dir/glad.c.o CMakeFiles/TriProject.dir/main.cpp.o CMakeFiles/TriProject.dir/shaders.cpp.o CMakeFiles/TriProject.dir/textures.cpp.o -o TriProject  -lGL -ldl -lglfw

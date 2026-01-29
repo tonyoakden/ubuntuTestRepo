@@ -1,0 +1,4 @@
+/home/tonyo/projects/tri/build-debug/CMakeFiles/TriProject.dir
+/home/tonyo/projects/tri/build-debug/CMakeFiles/run.dir
+/home/tonyo/projects/tri/build-debug/CMakeFiles/edit_cache.dir
+/home/tonyo/projects/tri/build-debug/CMakeFiles/rebuild_cache.dir

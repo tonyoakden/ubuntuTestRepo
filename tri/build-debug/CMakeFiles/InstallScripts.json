@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/tonyo/projects/tri/build-debug/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
